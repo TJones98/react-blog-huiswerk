@@ -1,7 +1,7 @@
 import './App.css'
 import {NavLink, Route, Routes} from 'react-router-dom';
-import HomePage from './pages/HomePage';
-import BlogOverview from "./pages/BlogOverview.jsx";
+import HomePage from './pages/HomePage/HomePage.jsx';
+import BlogOverview from "./pages/BlogOverview/BlogOverview.jsx";
 import NewPost from "./pages/NewPost.jsx";
 import PageNotFound from "./pages/PageNotFound.jsx";
 import IndividualBlogpost from "./pages/IndividualPostPage/IndividualBlogpost.jsx";
@@ -39,7 +39,7 @@ function App() {
                     </li>
                 </ul>
             </nav>
-            <main>
+            <main className="page-container">
                 <Routes>
                     <Route path="/" element={<HomePage/>}/>
                     <Route path="/posts" element={<BlogOverview/>}/>
@@ -48,6 +48,9 @@ function App() {
                     <Route path="/*" element={<PageNotFound/>}/>
                 </Routes>
             </main>
+            <footer>
+                <p>Blogventure © 2023 - ontwikkeld door NOVI Hogeschool </p>
+            </footer>
         </>
     )
 }
