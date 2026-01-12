@@ -16,9 +16,9 @@ function IndividualBlogpost() {
     return (
         <>
             <article className="blogpost">
-                <h1>{blogpost.title} ({blogpost.readTime} minuten)</h1>
+                <h1>{blogpost.title}</h1>
                 <h2>{blogpost.subtitle}</h2>
-                <p>Geschreven door {blogpost.author} op {formatDateString(blogpost.created)}</p>
+                <em>Geschreven door {blogpost.author} op {formatDateString(blogpost.created)} ({blogpost.readTime} minuten lezen)</em>
                 <p>{blogpost.content}</p>
                 <p>{blogpost.comments} reacties - {blogpost.shares} keer gedeeld</p>
                 <Link to="/posts">Terug naar overzichtpagina</Link>

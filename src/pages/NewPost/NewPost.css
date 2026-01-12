@@ -1,0 +1,35 @@
+.new-post-section {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    height: 100%;
+    overflow: auto;
+}
+
+.new-post-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-submit-button {
+    width: 20%;
+    height: 3em;
+    background: var(--color-spring-green);
+    border: 1px solid var(--color-spring-green);
+}
+
+input {
+    width: 100%;
+    height: 2.5em;
+}
+
+textarea {
+    width: 100%;
+    height: 10em;
+}
+
+.error-message {
+    color: red;
+    font-weight: bold;
+}

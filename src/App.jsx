@@ -2,8 +2,8 @@ import './App.css'
 import {NavLink, Route, Routes} from 'react-router-dom';
 import HomePage from './pages/HomePage/HomePage.jsx';
 import BlogOverview from "./pages/BlogOverview/BlogOverview.jsx";
-import NewPost from "./pages/NewPost.jsx";
-import PageNotFound from "./pages/PageNotFound.jsx";
+import NewPost from "./pages/NewPost/NewPost.jsx";
+import PageNotFound from "./pages/PageNotFound/PageNotFound.jsx";
 import IndividualBlogpost from "./pages/IndividualPostPage/IndividualBlogpost.jsx";
 import logoHeader from './assets/logo-medium.png'
 
